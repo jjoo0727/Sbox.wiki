@@ -1,2 +1,2 @@
 Welcome to the Sbox wiki!
-[https://snowyweather.tistory.com]
+[티스토리](https://snowyweather.tistory.com)
